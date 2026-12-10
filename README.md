@@ -4,6 +4,9 @@
 ![](https://img.shields.io/badge/Hexo版本-%3E%3D5.0.0-yellow)
 ![](https://img.shields.io/badge/许可证-Apache2.0-green)
 
+> [!WARNING]
+> 这个项目从 2026-12-10 开始已归档。想用 Material Design 风格的 Hexo 主题，试试 [fluid-dev/hexo-theme-fluid](https://github.com/fluid-dev/hexo-theme-fluid)；如果想直接用 Vue 写博客，试试 [YunYouJun/valaxy](https://github.com/YunYouJun/valaxy) 吧！
+
 主题预览：https://blog.lemonneko.moe
 
 ### Hexo用Vue有什么用？
